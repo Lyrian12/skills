@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="713px" height="211px" viewBox="0 0 713 211" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 99.1 -->
+    <title>Artboard Copy 7</title>
+    <defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3E6FD0"/></linearGradient></defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-12" transform="translate(11.482913, 47.301882)">
+            <g id="Group-4"><rect id="Rectangle" stroke="#979797" stroke-width="3" fill="url(#a)" x="1.5" y="1.5" width="161.2847" height="83.1192" rx="3"/><text font-family="Helvetica" font-size="17" fill="#FFFFFF"><tspan x="55.18" y="49.2">Build</tspan></text></g>
+            <g id="Group-5" transform="translate(249.118274, -6.883716)"><rect id="Rectangle" stroke="#979797" stroke-width="1" fill="#F5A623" x="0.5" y="0.5" width="173.8821" height="97.2247" rx="14"/><text font-family="Helvetica" font-size="13" fill="#333333"><tspan x="64.02" y="54.1">Run tests</tspan></text></g>
+            <g id="Group-6" transform="translate(514.77318, 3.119284)"><rect id="Rectangle" stroke="#417505" stroke-width="2" fill="#7ED321" x="1" y="1" width="150.9918" height="79.4411"/><text font-family="Helvetica" font-size="15" fill="#333333"><tspan x="52.7" y="45.9">Deploy</tspan></text></g>
+            <path d="M166.284712,43.558213 L243.118273,43.558213" id="Line" stroke="#979797" stroke-width="3"/>
+            <path d="M424.482913,41.103847 L511.291823,44.119284" id="Line-2" stroke="#333333" stroke-width="1"/>
+            <text font-family="Helvetica" font-size="9" fill="#999999"><tspan x="430.1" y="31.2">only if tests pass</tspan></text>
+        </g>
+    </g>
+</svg>

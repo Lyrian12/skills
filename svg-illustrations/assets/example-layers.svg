@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 376"
+     role="img" aria-labelledby="fig-example-layers-title fig-example-layers-desc">
+  <title id="fig-example-layers-title">What a container is made of</title>
+  <desc id="fig-example-layers-desc">A container is one thin writable layer on top of read-only layers that other containers share.</desc>
+  <style>
+    svg { --paper: #ffffff; --ink: #080808; --label: #4f4f4f; --guide: #7e7e7e; --hair: #b4b4b4; --tint: #f0f0f0; }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #080808; --ink: #ffffff; --label: #bcbcbc; --guide: #7d7d7d; --hair: #565656; --tint: #1e1e1e; }
+    }
+    .line, .object, .detail, .emph, .ring { fill: none; stroke: var(--ink); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .object { fill: var(--paper); }
+    .detail, .ring { stroke-width: 1.25; }
+    .emph   { stroke-width: 2.5; }
+    .hair   { fill: none; stroke: var(--hair); stroke-width: 1.25; stroke-linecap: round; }
+    .guide  { fill: none; stroke: var(--guide); stroke-width: 1.25; stroke-dasharray: 2 4; }
+    .solid, .dot { fill: var(--ink); }
+    .tint   { fill: var(--tint); }
+    .onink  { fill: none; stroke: var(--paper); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+    text    { font: 400 13px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--label); }
+    .name   { font-weight: 500; font-size: 15px; fill: var(--ink); }
+    .inv    { fill: var(--paper); }
+    .halo   { paint-order: stroke; stroke: var(--paper); stroke-width: 6; stroke-linejoin: round; }
+    .leader { fill: none; stroke: var(--hair); stroke-width: 1.25; stroke-linecap: round; }
+  </style>
+  <rect width="640" height="376" fill="var(--paper)" />
+  <g class="objects">
+    <path class="object" d="M69.94 292L160 344L250.06 292L250.06 302L160 354L69.94 302Z" />
+    <path class="tint" d="M160 344L250.06 292L250.06 302L160 354Z" />
+    <path class="line" d="M69.94 292L69.94 302L160 354L250.06 302L250.06 292M160 344L160 354" />
+    <path class="object" d="M160 240L250.06 292L160 344L69.94 292Z" />
+    <path class="hair" d="M160 292L121.9 314M172.73 299.35L134.63 321.35M185.37 306.65L147.27 328.65M198.1 314L160 336M160 292L198.1 314M147.27 299.35L185.37 321.35M134.63 306.65L172.73 328.65M121.9 314L160 336" />
+    <path class="guide" d="M250.06 238V288" />
+    <path class="guide" d="M69.94 238V288" />
+    <path class="object" d="M69.94 224L160 276L250.06 224L250.06 234L160 286L69.94 234Z" />
+    <path class="tint" d="M160 276L250.06 224L250.06 234L160 286Z" />
+    <path class="line" d="M69.94 224L69.94 234L160 286L250.06 234L250.06 224M160 276L160 286" />
+    <path class="object" d="M160 172L250.06 224L160 276L69.94 224Z" />
+    <path class="detail" d="M160 224L175.59 233L160 242L144.41 233Z" />
+    <path class="detail" d="M137.48 237L153.07 246L137.48 255L121.9 246Z" />
+    <path class="detail" d="M182.52 237L198.1 246L182.52 255L166.93 246Z" />
+    <path class="detail" d="M160 250L175.59 259L160 268L144.41 259Z" />
+    <path class="guide" d="M250.06 170V220" />
+    <path class="guide" d="M69.94 170V220" />
+    <path class="object" d="M69.94 156L160 208L250.06 156L250.06 166L160 218L69.94 166Z" />
+    <path class="tint" d="M160 208L250.06 156L250.06 166L160 218Z" />
+    <path class="line" d="M69.94 156L69.94 166L160 218L250.06 166L250.06 156M160 208L160 218" />
+    <path class="object" d="M160 104L250.06 156L160 208L69.94 156Z" />
+    <path class="detail" d="M158.27 159L192.91 179M146.14 166L168.66 179M134.02 173L165.2 191" />
+    <path class="guide" d="M250.06 102V152" />
+    <path class="guide" d="M69.94 102V152" />
+    <path class="object" d="M69.94 88L160 140L250.06 88L250.06 94L160 146L69.94 94Z" />
+    <path class="tint" d="M160 140L250.06 88L250.06 94L160 146Z" />
+    <path class="line" d="M69.94 88L69.94 94L160 146L250.06 94L250.06 88M160 140L160 146" />
+    <path class="solid" d="M160 36L250.06 88L160 140L69.94 88Z" />
+    <path class="onink" d="M154.8 67L196.37 91M140.95 75L168.66 91M127.09 83L163.46 104" />
+    <path class="leader" d="M260.06 91H328" />
+    <path class="leader" d="M260.06 159H328" />
+    <path class="leader" d="M260.06 227H328" />
+    <path class="leader" d="M260.06 295H328" />
+  </g>
+  <g class="texts">
+    <text class="name" x="344" y="96">Your container</text>
+    <text x="344" y="116">the only layer you can write to</text>
+    <text class="name" x="344" y="164">Your code</text>
+    <text x="344" y="184">copied last, because it changes most</text>
+    <text class="name" x="344" y="232">Dependencies</text>
+    <text x="344" y="252">reused until the list changes</text>
+    <text class="name" x="344" y="300">Operating system</text>
+    <text x="344" y="320">shared by every image built on it</text>
+  </g>
+</svg>

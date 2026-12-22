@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: animates-a-debounce
+expected_outcome: |
+  An animated standalone figure where many keystrokes give one call after a pause, complete when motion is off.

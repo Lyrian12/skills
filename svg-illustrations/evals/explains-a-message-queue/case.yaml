@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: explains-a-message-queue
+expected_outcome: |
+  An ink figure whose single idea is that the queue absorbs bursts while the consumer works at its own pace, labelled in French.

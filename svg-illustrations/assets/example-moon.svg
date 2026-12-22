@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"
+     role="img" aria-labelledby="fig-example-moon-title fig-example-moon-desc">
+  <title id="fig-example-moon-title">Why the Moon has phases</title>
+  <desc id="fig-example-moon-desc">The Sun always lights half of the Moon. As it goes around the Earth, we see that same half from a different side.</desc>
+  <style>
+    svg { --paper: #ffffff; --ink: #080808; --label: #4f4f4f; --guide: #7e7e7e; --hair: #b4b4b4; --tint: #f0f0f0; }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #080808; --ink: #ffffff; --label: #bcbcbc; --guide: #7d7d7d; --hair: #565656; --tint: #1e1e1e; }
+    }
+    .line, .object, .detail, .emph, .ring { fill: none; stroke: var(--ink); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .object { fill: var(--paper); }
+    .detail, .ring { stroke-width: 1.25; }
+    .emph   { stroke-width: 2.5; }
+    .hair   { fill: none; stroke: var(--hair); stroke-width: 1.25; stroke-linecap: round; }
+    .guide  { fill: none; stroke: var(--guide); stroke-width: 1.25; stroke-dasharray: 2 4; }
+    .solid, .dot { fill: var(--ink); }
+    .tint   { fill: var(--tint); }
+    .onink  { fill: none; stroke: var(--paper); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+    text    { font: 400 13px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--label); }
+    .name   { font-weight: 500; font-size: 15px; fill: var(--ink); }
+    .inv    { fill: var(--paper); }
+    .halo   { paint-order: stroke; stroke: var(--paper); stroke-width: 6; stroke-linejoin: round; }
+  </style>
+  <defs>
+    <marker id="fig-example-moon-arrow" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path class="detail" d="M3 1.5L7.5 5L3 8.5" />
+    </marker>
+  </defs>
+  <rect width="640" height="400" fill="var(--paper)" />
+  <g class="guides">
+    <circle class="guide" cx="232" cy="200" r="84" />
+    <path class="hair" d="M333 200L348 200" />
+    <path class="hair" d="M303.42 128.58L314.02 117.98" />
+    <path class="hair" d="M232 99L232 84" />
+    <path class="hair" d="M160.58 128.58L149.98 117.98" />
+    <path class="hair" d="M131 200L116 200" />
+    <path class="hair" d="M160.58 271.42L149.98 282.02" />
+    <path class="hair" d="M232 301L232 316" />
+    <path class="hair" d="M303.42 271.42L314.02 282.02" />
+  </g>
+  <g class="links">
+    <path class="detail" d="M608 120H520" marker-end="url(#fig-example-moon-arrow)" />
+    <path class="detail" d="M608 160H520" marker-end="url(#fig-example-moon-arrow)" />
+    <path class="detail" d="M608 200H520" marker-end="url(#fig-example-moon-arrow)" />
+    <path class="detail" d="M608 240H520" marker-end="url(#fig-example-moon-arrow)" />
+    <path class="detail" d="M608 280H520" marker-end="url(#fig-example-moon-arrow)" />
+  </g>
+  <g class="objects">
+    <circle class="object" cx="232" cy="200" r="24" />
+    <path class="detail" d="M208 200H256" />
+    <circle class="object" cx="316" cy="200" r="11" />
+    <path class="solid" d="M316 189A11 11 0 0 0 316 211Z" />
+    <circle class="solid" cx="372" cy="200" r="18" />
+    <circle class="object" cx="291.4" cy="140.6" r="11" />
+    <path class="solid" d="M291.4 129.6A11 11 0 0 0 291.4 151.6Z" />
+    <circle class="object" cx="330.99" cy="101.01" r="18" />
+    <path class="solid" d="M330.99 83.01A18 18 0 0 0 330.99 119.01A12.73 18 0 0 0 330.99 83.01Z" />
+    <circle class="object" cx="232" cy="116" r="11" />
+    <path class="solid" d="M232 105A11 11 0 0 0 232 127Z" />
+    <circle class="object" cx="232" cy="60" r="18" />
+    <path class="solid" d="M232 42A18 18 0 0 0 232 78Z" />
+    <circle class="object" cx="172.6" cy="140.6" r="11" />
+    <path class="solid" d="M172.6 129.6A11 11 0 0 0 172.6 151.6Z" />
+    <circle class="object" cx="133.01" cy="101.01" r="18" />
+    <path class="solid" d="M133.01 83.01A18 18 0 0 0 133.01 119.01A12.73 18 0 0 1 133.01 83.01Z" />
+    <circle class="object" cx="148" cy="200" r="11" />
+    <path class="solid" d="M148 189A11 11 0 0 0 148 211Z" />
+    <circle class="object" cx="92" cy="200" r="18" />
+    <circle class="object" cx="172.6" cy="259.4" r="11" />
+    <path class="solid" d="M172.6 248.4A11 11 0 0 0 172.6 270.4Z" />
+    <circle class="object" cx="133.01" cy="298.99" r="18" />
+    <path class="solid" d="M133.01 280.99A18 18 0 0 1 133.01 316.99A12.73 18 0 0 0 133.01 280.99Z" />
+    <circle class="object" cx="232" cy="284" r="11" />
+    <path class="solid" d="M232 273A11 11 0 0 0 232 295Z" />
+    <circle class="object" cx="232" cy="340" r="18" />
+    <path class="solid" d="M232 322A18 18 0 0 1 232 358Z" />
+    <circle class="object" cx="291.4" cy="259.4" r="11" />
+    <path class="solid" d="M291.4 248.4A11 11 0 0 0 291.4 270.4Z" />
+    <circle class="object" cx="330.99" cy="298.99" r="18" />
+    <path class="solid" d="M330.99 280.99A18 18 0 0 1 330.99 316.99A12.73 18 0 0 1 330.99 280.99Z" />
+  </g>
+  <g class="texts">
+    <text class="name" x="232" y="244" text-anchor="middle">Earth</text>
+    <text class="name" x="564" y="96" text-anchor="middle">Sunlight</text>
+    <text x="400" y="204">new</text>
+    <text x="64" y="204" text-anchor="end">full</text>
+    <text x="232" y="30" text-anchor="middle">first quarter</text>
+    <text x="232" y="380" text-anchor="middle">last quarter</text>
+  </g>
+</svg>

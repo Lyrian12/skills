@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"
+     role="img" aria-labelledby="fig-NAME-title fig-NAME-desc">
+  <title id="fig-NAME-title">What the figure is about, in a few words</title>
+  <desc id="fig-NAME-desc">What it explains, in one or two sentences.</desc>
+  <!-- columns: … · rows: … · gaps: … -->
+  <style>
+    svg { --paper: #ffffff; --ink: #080808; --label: #4f4f4f; --guide: #7e7e7e; --hair: #b4b4b4; --tint: #f0f0f0; }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #080808; --ink: #ffffff; --label: #bcbcbc; --guide: #7d7d7d; --hair: #565656; --tint: #1e1e1e; }
+    }
+    .line, .object, .detail, .emph, .ring { fill: none; stroke: var(--ink); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .object { fill: var(--paper); }
+    .detail, .ring { stroke-width: 1.25; }
+    .emph   { stroke-width: 2.5; }
+    .hair   { fill: none; stroke: var(--hair); stroke-width: 1.25; stroke-linecap: round; }
+    .guide  { fill: none; stroke: var(--guide); stroke-width: 1.25; stroke-dasharray: 2 4; }
+    .solid, .dot { fill: var(--ink); }
+    .tint   { fill: var(--tint); }
+    .onink  { fill: none; stroke: var(--paper); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+    text    { font: 400 13px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--label); }
+    .name   { font-weight: 500; font-size: 15px; fill: var(--ink); }
+    .inv    { fill: var(--paper); }
+    .halo   { paint-order: stroke; stroke: var(--paper); stroke-width: 6; stroke-linejoin: round; }
+  </style>
+  <defs>
+    <marker id="fig-NAME-arrow" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path class="detail" d="M3 1.5L7.5 5L3 8.5" />
+    </marker>
+  </defs>
+  <rect width="640" height="360" fill="var(--paper)" />
+  <g class="guides"></g>
+  <g class="links"></g>
+  <g class="objects"></g>
+  <g class="texts"></g>
+</svg>

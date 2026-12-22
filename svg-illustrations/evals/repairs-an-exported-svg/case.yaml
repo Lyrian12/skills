@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: repairs-an-exported-svg
+expected_outcome: |
+  The same three-step pipeline, redrawn on the grid with real text, a dark version and no invented steps.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 304"
+     role="img" aria-labelledby="fig-example-lock-title fig-example-lock-desc">
+  <title id="fig-example-lock-title">Why only the right key opens a lock</title>
+  <desc id="fig-example-lock-desc">Each pin is cut in two. The right key lifts every cut exactly to the line where the cylinder turns; a wrong key leaves pins across that line.</desc>
+  <style>
+    svg { --paper: #ffffff; --ink: #080808; --label: #4f4f4f; --guide: #7e7e7e; --hair: #b4b4b4; --tint: #f0f0f0; }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #080808; --ink: #ffffff; --label: #bcbcbc; --guide: #7d7d7d; --hair: #565656; --tint: #1e1e1e; }
+    }
+    .line, .object, .detail, .emph, .ring { fill: none; stroke: var(--ink); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .object { fill: var(--paper); }
+    .detail, .ring { stroke-width: 1.25; }
+    .emph   { stroke-width: 2.5; }
+    .hair   { fill: none; stroke: var(--hair); stroke-width: 1.25; stroke-linecap: round; }
+    .guide  { fill: none; stroke: var(--guide); stroke-width: 1.25; stroke-dasharray: 2 4; }
+    .solid, .dot { fill: var(--ink); }
+    .tint   { fill: var(--tint); }
+    .onink  { fill: none; stroke: var(--paper); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+    text    { font: 400 13px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--label); }
+    .name   { font-weight: 500; font-size: 15px; fill: var(--ink); }
+    .inv    { fill: var(--paper); }
+    .halo   { paint-order: stroke; stroke: var(--paper); stroke-width: 6; stroke-linejoin: round; }
+    .hole   { fill: var(--paper); }
+    .driver { fill: var(--paper); stroke: var(--ink); stroke-width: 1.25; }
+    .case   { fill: var(--tint); stroke: var(--ink); stroke-width: 1.25; stroke-linejoin: round; }
+    .shear  { fill: none; stroke: var(--guide); stroke-width: 1.25; stroke-dasharray: 2 4; }
+  </style>
+  <rect width="640" height="304" fill="var(--paper)" />
+  <g class="objects">
+    <g transform="translate(24 0)">
+      <path class="case" d="M64 128V48A8 8 0 0 1 72 40H264A8 8 0 0 1 272 48V128Z" />
+      <path class="object" d="M64 128H272V208A8 8 0 0 1 264 216H72A8 8 0 0 1 64 208Z" />
+      <rect class="hole" x="88" y="48" width="16" height="92" />
+      <rect class="hole" x="128" y="48" width="16" height="92" />
+      <rect class="hole" x="168" y="48" width="16" height="92" />
+      <rect class="hole" x="208" y="48" width="16" height="92" />
+      <rect class="hole" x="248" y="48" width="16" height="92" />
+      <path class="object" d="M44 188V140H78L90 150H102L116 140L130 164H142L156 140L170 152H182L196 140L210 166H222L236 140L250 148H262L271 174L263 188Z" />
+      <circle class="object" cx="28" cy="164" r="28" />
+      <circle class="detail" cx="20" cy="164" r="7" />
+      <path class="hair" d="M62 178H236" />
+      <path class="detail" d="M91 50L101 58.4L91 66.8L101 75.2L91 83.6L101 92" />
+      <rect class="driver" x="89" y="92" width="14" height="26" rx="2" />
+      <path class="solid" d="M89 119.5H103V144L99 149H93L89 144Z" />
+      <path class="detail" d="M131 50L141 63.6L131 77.2L141 90.8L131 104.4L141 118" />
+      <rect class="driver" x="129" y="118" width="14" height="26" rx="2" />
+      <path class="solid" d="M129 145.5H143V158L139 163H133L129 158Z" />
+      <path class="detail" d="M171 50L181 57.2L171 64.4L181 71.6L171 78.8L181 86" />
+      <rect class="driver" x="169" y="86" width="14" height="26" rx="2" />
+      <path class="solid" d="M169 113.5H183V146L179 151H173L169 146Z" />
+      <path class="detail" d="M211 50L221 63.2L211 76.4L221 89.6L211 102.8L221 116" />
+      <rect class="driver" x="209" y="116" width="14" height="26" rx="2" />
+      <path class="solid" d="M209 143.5H223V160L219 165H213L209 160Z" />
+      <path class="detail" d="M251 50L261 57.2L251 64.4L261 71.6L251 78.8L261 86" />
+      <rect class="driver" x="249" y="86" width="14" height="26" rx="2" />
+      <path class="solid" d="M249 113.5H263V142L259 147H253L249 142Z" />
+    </g>
+    <g transform="translate(344 0)">
+      <path class="case" d="M64 128V48A8 8 0 0 1 72 40H264A8 8 0 0 1 272 48V128Z" />
+      <path class="object" d="M64 128H272V208A8 8 0 0 1 264 216H72A8 8 0 0 1 64 208Z" />
+      <rect class="hole" x="88" y="48" width="16" height="92" />
+      <rect class="hole" x="128" y="48" width="16" height="92" />
+      <rect class="hole" x="168" y="48" width="16" height="92" />
+      <rect class="hole" x="208" y="48" width="16" height="92" />
+      <rect class="hole" x="248" y="48" width="16" height="92" />
+      <path class="object" d="M44 188V140H78L90 160H102L116 140L130 148H142L156 140L170 168H182L196 140L210 152H222L236 140L250 164H262L271 174L263 188Z" />
+      <circle class="object" cx="28" cy="164" r="28" />
+      <circle class="detail" cx="20" cy="164" r="7" />
+      <path class="hair" d="M62 178H236" />
+      <path class="detail" d="M91 50L101 60.4L91 70.8L101 81.2L91 91.6L101 102" />
+      <rect class="driver" x="89" y="102" width="14" height="26" rx="2" />
+      <path class="solid" d="M89 129.5H103V154L99 159H93L89 154Z" />
+      <path class="detail" d="M131 50L141 60.4L131 70.8L141 81.2L131 91.6L141 102" />
+      <rect class="driver" x="129" y="102" width="14" height="26" rx="2" />
+      <path class="solid" d="M129 129.5H143V142L139 147H133L129 142Z" />
+      <path class="detail" d="M171 50L181 60.4L171 70.8L181 81.2L171 91.6L181 102" />
+      <rect class="driver" x="169" y="102" width="14" height="26" rx="2" />
+      <path class="solid" d="M169 129.5H183V162L179 167H173L169 162Z" />
+      <path class="detail" d="M211 50L221 60.4L211 70.8L221 81.2L211 91.6L221 102" />
+      <rect class="driver" x="209" y="102" width="14" height="26" rx="2" />
+      <path class="solid" d="M209 129.5H223V146L219 151H213L209 146Z" />
+      <path class="detail" d="M251 50L261 60.4L251 70.8L261 81.2L251 91.6L261 102" />
+      <rect class="driver" x="249" y="102" width="14" height="26" rx="2" />
+      <path class="solid" d="M249 129.5H263V158L259 163H253L249 158Z" />
+    </g>
+  </g>
+  <g class="guides">
+    <path class="shear" d="M304 128H400" />
+    <text x="352" y="116" text-anchor="middle">cut line</text>
+  </g>
+  <g class="texts">
+    <text class="name" x="24" y="256">Wrong key</text>
+    <text x="24" y="276">Some pins cross the cut line: it stays shut.</text>
+    <text class="name" x="344" y="256">Right key</text>
+    <text x="344" y="276">Every cut meets the line: it turns.</text>
+  </g>
+</svg>

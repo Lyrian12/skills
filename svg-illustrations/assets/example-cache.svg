@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280"
+     role="img" aria-labelledby="fig-example-cache-title fig-example-cache-desc">
+  <title id="fig-example-cache-title">A cache in front of a server</title>
+  <desc id="fig-example-cache-desc">The first visit travels all the way to the server, and the cache keeps a copy on the way back. The next visits turn around at the cache.</desc>
+  <!-- browser 24-168, cache 296-392, server 520-616: equal gaps of 128. One trip = one line, so its length is the time it takes. -->
+  <style>
+    svg { --paper: #ffffff; --ink: #080808; --label: #4f4f4f; --guide: #7e7e7e; --hair: #b4b4b4; --tint: #f0f0f0; }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #080808; --ink: #ffffff; --label: #bcbcbc; --guide: #7d7d7d; --hair: #565656; --tint: #1e1e1e; }
+    }
+    .line, .object, .detail, .emph, .ring { fill: none; stroke: var(--ink); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .object { fill: var(--paper); }
+    .detail, .ring { stroke-width: 1.25; }
+    .emph   { stroke-width: 2.5; }
+    .hair   { fill: none; stroke: var(--hair); stroke-width: 1.25; stroke-linecap: round; }
+    .guide  { fill: none; stroke: var(--guide); stroke-width: 1.25; stroke-dasharray: 2 4; }
+    .solid, .dot { fill: var(--ink); }
+    .tint   { fill: var(--tint); }
+    .onink  { fill: none; stroke: var(--paper); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+    text    { font: 400 13px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--label); }
+    .name   { font-weight: 500; font-size: 15px; fill: var(--ink); }
+    .inv    { fill: var(--paper); }
+    .halo   { paint-order: stroke; stroke: var(--paper); stroke-width: 6; stroke-linejoin: round; }
+    .sheet  { fill: var(--paper); }
+    .copy .detail { stroke: var(--ink); }
+    .copy   { animation: copy 10s infinite both; }
+    @keyframes copy { 0%, 27.9% { opacity: 0; animation-timing-function: ease-out; } 31.9%, 94% { opacity: 1; animation-timing-function: ease-in; } 98%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .live { display: none; } }
+  </style>
+  <defs>
+    <marker id="fig-example-cache-arrow" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path class="detail" d="M3 1.5L7.5 5L3 8.5" />
+    </marker>
+  </defs>
+  <rect width="640" height="280" fill="var(--paper)" />
+  <g class="links">
+    <path class="line" d="M172 88H502A12 12 0 0 1 502 112H177" marker-end="url(#fig-example-cache-arrow)" />
+    <path class="line" d="M172 152H278A12 12 0 0 1 278 176H177" marker-end="url(#fig-example-cache-arrow)" />
+  </g>
+  <g class="live">
+    <circle class="solid" r="5" opacity="0"><animateMotion path="M172 88H502A12 12 0 0 1 502 112H177" dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.05;0.351;1" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.05;0.06;0.341;0.351;1" dur="10s" repeatCount="indefinite" /></circle>
+    <circle class="solid" r="5" opacity="0"><animateMotion path="M172 152H278A12 12 0 0 1 278 176H177" dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5;0.606;1" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.51;0.596;0.606;1" dur="10s" repeatCount="indefinite" /></circle>
+    <circle class="solid" r="5" opacity="0"><animateMotion path="M172 152H278A12 12 0 0 1 278 176H177" dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.7;0.806;1" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7;0.71;0.796;0.806;1" dur="10s" repeatCount="indefinite" /></circle>
+  </g>
+  <g class="objects">
+    <rect class="object" x="24" y="44" width="144" height="152" rx="8" />
+    <path class="detail" d="M24 68H168" />
+    <circle class="dot" cx="36" cy="56" r="1.5" />
+    <circle class="dot" cx="43" cy="56" r="1.5" />
+    <circle class="dot" cx="50" cy="56" r="1.5" />
+    <rect class="tint" x="40" y="84" width="112" height="44" rx="4" />
+    <path class="detail" d="M40 144H104" />
+    <path class="hair" d="M40 156H152M40 168H140M40 180H92" />
+    <rect class="solid" x="296" y="44" width="96" height="152" rx="10" />
+    <g class="copy" transform="translate(344 120)">
+      <path class="sheet" d="M-22 -24A4 4 0 0 1 -18 -28H9L22 -15V24A4 4 0 0 1 18 28H-18A4 4 0 0 1 -22 24Z" />
+      <path class="detail" d="M9 -28V-19A4 4 0 0 0 13 -15H22" />
+      <path class="hair" d="M-12 -4H12M-12 6H12M-12 16H2" />
+    </g>
+    <rect class="object" x="520" y="44" width="96" height="24" rx="4" />
+    <circle class="dot" cx="533" cy="56" r="2" />
+    <path class="hair" d="M572 52H602M572 60H602" />
+    <rect class="object" x="520" y="76" width="96" height="24" rx="4" />
+    <circle class="dot" cx="533" cy="88" r="2" />
+    <path class="hair" d="M572 84H602M572 92H602" />
+    <rect class="object" x="520" y="108" width="96" height="24" rx="4" />
+    <circle class="ring" cx="533" cy="120" r="2" />
+    <path class="hair" d="M572 116H602M572 124H602" />
+    <rect class="object" x="520" y="140" width="96" height="24" rx="4" />
+    <circle class="ring" cx="533" cy="152" r="2" />
+    <path class="hair" d="M572 148H602M572 156H602" />
+    <rect class="object" x="520" y="172" width="96" height="24" rx="4" />
+    <circle class="ring" cx="533" cy="184" r="2" />
+    <path class="hair" d="M572 180H602M572 188H602" />
+  </g>
+  <g class="texts">
+    <text x="232" y="76" text-anchor="middle">first visit</text>
+    <text x="232" y="140" text-anchor="middle">next visits</text>
+    <text class="name" x="96" y="228" text-anchor="middle">Browser</text>
+    <text x="96" y="248" text-anchor="middle">asks for a page</text>
+    <text class="name" x="344" y="228" text-anchor="middle">Cache</text>
+    <text x="344" y="248" text-anchor="middle">keeps a copy</text>
+    <text class="name" x="568" y="228" text-anchor="middle">Server</text>
+    <text x="568" y="248" text-anchor="middle">builds it once</text>
+  </g>
+</svg>

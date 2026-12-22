@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836 480"
+     role="img" aria-labelledby="fig-parts-title fig-parts-desc">
+  <title id="fig-parts-title">Parts</title>
+  <desc id="fig-parts-desc">Objects drawn in the style of the family, each around its own center, ready to copy into a figure.</desc>
+  <style>
+    svg { --paper: #ffffff; --ink: #080808; --label: #4f4f4f; --guide: #7e7e7e; --hair: #b4b4b4; --tint: #f0f0f0; }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #080808; --ink: #ffffff; --label: #bcbcbc; --guide: #7d7d7d; --hair: #565656; --tint: #1e1e1e; }
+    }
+    .line, .object, .detail, .emph, .ring { fill: none; stroke: var(--ink); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .object { fill: var(--paper); }
+    .detail, .ring { stroke-width: 1.25; }
+    .emph   { stroke-width: 2.5; }
+    .hair   { fill: none; stroke: var(--hair); stroke-width: 1.25; stroke-linecap: round; }
+    .guide  { fill: none; stroke: var(--guide); stroke-width: 1.25; stroke-dasharray: 2 4; }
+    .solid, .dot { fill: var(--ink); }
+    .tint   { fill: var(--tint); }
+    .onink  { fill: none; stroke: var(--paper); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+    text    { font: 400 13px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--label); }
+    .name   { font-weight: 500; font-size: 15px; fill: var(--ink); }
+    .inv    { fill: var(--paper); }
+    .halo   { paint-order: stroke; stroke: var(--paper); stroke-width: 6; stroke-linejoin: round; }
+    .size { font-size: 12px; fill: var(--guide); }
+  </style>
+  <rect width="836" height="480" fill="var(--paper)" />
+  <g class="objects">
+    <g class="part-browser" transform="translate(88 80)">
+      <rect class="object" x="-56" y="-40" width="112" height="80" rx="8" />
+      <path class="detail" d="M-56 -24H56" />
+      <circle class="dot" cx="-46" cy="-32" r="1.5" />
+      <circle class="dot" cx="-40" cy="-32" r="1.5" />
+      <circle class="dot" cx="-34" cy="-32" r="1.5" />
+      <rect class="tint" x="-44" y="-12" width="40" height="40" rx="3" />
+      <path class="detail" d="M8 -8H44" />
+      <path class="hair" d="M8 4H40M8 14H44M8 24H28" />
+    </g>
+    <g class="part-phone" transform="translate(224 80)">
+      <rect class="object" x="-20" y="-36" width="40" height="72" rx="8" />
+      <path class="detail" d="M-4 -29H4" />
+      <rect class="tint" x="-12" y="-20" width="24" height="20" rx="3" />
+      <path class="hair" d="M-12 10H12M-12 19H4" />
+    </g>
+    <g class="part-server" transform="translate(360 80)">
+      <rect class="object" x="-40" y="-40" width="80" height="24" rx="4" />
+      <circle class="dot" cx="-29" cy="-28" r="2" />
+      <circle class="ring" cx="-20" cy="-28" r="2" />
+      <path class="hair" d="M8 -32H28M8 -24H28" />
+      <rect class="object" x="-40" y="-12" width="80" height="24" rx="4" />
+      <circle class="dot" cx="-29" cy="0" r="2" />
+      <circle class="ring" cx="-20" cy="0" r="2" />
+      <path class="hair" d="M8 -4H28M8 4H28" />
+      <rect class="object" x="-40" y="16" width="80" height="24" rx="4" />
+      <circle class="dot" cx="-29" cy="28" r="2" />
+      <circle class="ring" cx="-20" cy="28" r="2" />
+      <path class="hair" d="M8 24H28M8 32H28" />
+    </g>
+    <g class="part-database" transform="translate(496 80)">
+      <path class="object" d="M-32 -29V29C-32 35 -18 40 0 40S32 35 32 29V-29" />
+      <ellipse class="object" cx="0" cy="-29" rx="32" ry="11" />
+      <path class="detail" d="M-32 -8C-32 -2 -18 3 0 3S32 -2 32 -8M-32 11C-32 17 -18 22 0 22S32 17 32 11" />
+    </g>
+    <g class="part-document" transform="translate(632 80)">
+      <path class="object" d="M-28 -32A4 4 0 0 1 -24 -36H12L28 -20V32A4 4 0 0 1 24 36H-24A4 4 0 0 1 -28 32Z" />
+      <path class="detail" d="M12 -36V-24A4 4 0 0 0 16 -20H28" />
+      <path class="hair" d="M-16 -8H16M-16 2H16M-16 12H16M-16 22H2" />
+    </g>
+    <g class="part-person" transform="translate(768 80)">
+      <circle class="object" cx="0" cy="-18" r="14" />
+      <path class="object" d="M-28 32V28C-28 14 -16 6 0 6S28 14 28 28V32" />
+    </g>
+    <g class="part-clock" transform="translate(88 224)">
+      <circle class="object" cx="0" cy="0" r="32" />
+      <path class="hair" d="M0 -26V-22M26 0H22M0 26V22M-26 0H-22" />
+      <path class="line" d="M0 0V-18M0 0L11 8" />
+      <circle class="dot" cx="0" cy="0" r="2.5" />
+    </g>
+    <g class="part-gear" transform="translate(224 224)">
+      <path class="object" d="M27.72 -3.95L38.24 -3.01A38.36 38.36 0 0 1 38.24 3.01L27.72 3.95A28 28 0 0 1 25.98 10.44L34.62 16.51A38.36 38.36 0 0 1 31.61 21.73L22.03 17.28A28 28 0 0 1 17.28 22.03L21.73 31.61A38.36 38.36 0 0 1 16.51 34.62L10.44 25.98A28 28 0 0 1 3.95 27.72L3.01 38.24A38.36 38.36 0 0 1 -3.01 38.24L-3.95 27.72A28 28 0 0 1 -10.44 25.98L-16.51 34.62A38.36 38.36 0 0 1 -21.73 31.61L-17.28 22.03A28 28 0 0 1 -22.03 17.28L-31.61 21.73A38.36 38.36 0 0 1 -34.62 16.51L-25.98 10.44A28 28 0 0 1 -27.72 3.95L-38.24 3.01A38.36 38.36 0 0 1 -38.24 -3.01L-27.72 -3.95A28 28 0 0 1 -25.98 -10.44L-34.62 -16.51A38.36 38.36 0 0 1 -31.61 -21.73L-22.03 -17.28A28 28 0 0 1 -17.28 -22.03L-21.73 -31.61A38.36 38.36 0 0 1 -16.51 -34.62L-10.44 -25.98A28 28 0 0 1 -3.95 -27.72L-3.01 -38.24A38.36 38.36 0 0 1 3.01 -38.24L3.95 -27.72A28 28 0 0 1 10.44 -25.98L16.51 -34.62A38.36 38.36 0 0 1 21.73 -31.61L17.28 -22.03A28 28 0 0 1 22.03 -17.28L31.61 -21.73A38.36 38.36 0 0 1 34.62 -16.51L25.98 -10.44A28 28 0 0 1 27.72 -3.95Z" />
+      <circle class="detail" cx="0" cy="0" r="18" />
+      <circle class="object" cx="0" cy="0" r="7" />
+    </g>
+    <g class="part-padlock" transform="translate(360 224)">
+      <path class="line" d="M-15 -6V-19A15 15 0 0 1 15 -19V-6" />
+      <rect class="object" x="-24" y="-6" width="48" height="40" rx="6" />
+      <circle class="dot" cx="0" cy="10" r="4.5" />
+      <path class="emph" d="M0 10V20" />
+    </g>
+    <g class="part-key" transform="translate(496 224)">
+      <path class="object" d="M-16 -4H44V4H38V11H32V4H27V8H21V4H-16Z" />
+      <circle class="object" cx="-28" cy="0" r="16" />
+      <circle class="detail" cx="-33" cy="0" r="5" />
+    </g>
+    <g class="part-envelope" transform="translate(632 224)">
+      <rect class="object" x="-40" y="-26" width="80" height="52" rx="5" />
+      <path class="detail" d="M-37 -23L-5 4A8 8 0 0 0 5 4L37 -23" />
+    </g>
+    <g class="part-package" transform="translate(768 224)">
+      <path class="object" d="M0 -40L34.64 -20V20L0 40L-34.64 20V-20Z" />
+      <path class="tint" d="M0 0L34.64 -20V20L0 40Z" />
+      <path class="line" d="M0 -40L34.64 -20V20L0 40L-34.64 20V-20ZM-34.64 -20L0 0L34.64 -20M0 0V40" />
+      <path class="detail" d="M-17.32 -30L17.32 -10V2" />
+    </g>
+    <g class="part-chip" transform="translate(88 368)">
+      <path class="detail" d="M-16 -28V-36M-16 28V36M-28 -16H-36M28 -16H36M0 -28V-36M0 28V36M-28 0H-36M28 0H36M16 -28V-36M16 28V36M-28 16H-36M28 16H36" />
+      <rect class="object" x="-28" y="-28" width="56" height="56" rx="6" />
+      <rect class="tint" x="-14" y="-14" width="28" height="28" rx="3" />
+      <circle class="dot" cx="-20" cy="-20" r="1.5" />
+    </g>
+    <g class="part-folder" transform="translate(224 368)">
+      <path class="object" d="M-40 24V-25A5 5 0 0 1 -35 -30H-14L-6 -21H35A5 5 0 0 1 40 -16V25A5 5 0 0 1 35 30H-35A5 5 0 0 1 -40 25Z" />
+      <path class="detail" d="M-40 -10H40" />
+    </g>
+    <g class="part-terminal" transform="translate(360 368)">
+      <rect class="object" x="-52" y="-36" width="104" height="72" rx="8" />
+      <path class="line" d="M-38 -16L-28 -8L-38 0" />
+      <path class="detail" d="M-20 0H-4" />
+      <path class="hair" d="M-38 14H8M-38 23H-10" />
+    </g>
+    <g class="part-magnifier" transform="translate(496 368)">
+      <circle class="object" cx="-7" cy="-7" r="23" />
+      <path class="emph" d="M10.5 10.5L30 30" />
+      <path class="hair" d="M-21 -9A15 15 0 0 1 -9 -21" />
+    </g>
+    <g class="part-cloud" transform="translate(632 368)">
+      <path class="object" d="M-26 30A20 20 0 0 1 -30 -9.6A24 24 0 0 1 15 -17A17 17 0 0 1 33 -3.5A17 17 0 0 1 31 30Z" />
+    </g>
+    <g class="part-shield" transform="translate(768 368)">
+      <path class="object" d="M0 -36C9 -29 19 -26 30 -25V-3C30 16 19 29 0 36C-19 29 -30 16 -30 -3V-25C-19 -26 -9 -29 0 -36Z" />
+      <path class="line" d="M-11 0L-3 8L12 -9" />
+    </g>
+  </g>
+  <g class="texts">
+    <text x="88" y="144" text-anchor="middle">browser</text>
+    <text class="size" x="88" y="160" text-anchor="middle">112 × 80</text>
+    <text x="224" y="144" text-anchor="middle">phone</text>
+    <text class="size" x="224" y="160" text-anchor="middle">40 × 72</text>
+    <text x="360" y="144" text-anchor="middle">server</text>
+    <text class="size" x="360" y="160" text-anchor="middle">80 × 80</text>
+    <text x="496" y="144" text-anchor="middle">database</text>
+    <text class="size" x="496" y="160" text-anchor="middle">64 × 80</text>
+    <text x="632" y="144" text-anchor="middle">document</text>
+    <text class="size" x="632" y="160" text-anchor="middle">56 × 72</text>
+    <text x="768" y="144" text-anchor="middle">person</text>
+    <text class="size" x="768" y="160" text-anchor="middle">56 × 64</text>
+    <text x="88" y="288" text-anchor="middle">clock</text>
+    <text class="size" x="88" y="304" text-anchor="middle">64 × 64</text>
+    <text x="224" y="288" text-anchor="middle">gear</text>
+    <text class="size" x="224" y="304" text-anchor="middle">76 × 76</text>
+    <text x="360" y="288" text-anchor="middle">padlock</text>
+    <text class="size" x="360" y="304" text-anchor="middle">48 × 68</text>
+    <text x="496" y="288" text-anchor="middle">key</text>
+    <text class="size" x="496" y="304" text-anchor="middle">88 × 32</text>
+    <text x="632" y="288" text-anchor="middle">envelope</text>
+    <text class="size" x="632" y="304" text-anchor="middle">80 × 52</text>
+    <text x="768" y="288" text-anchor="middle">package</text>
+    <text class="size" x="768" y="304" text-anchor="middle">72 × 80</text>
+    <text x="88" y="432" text-anchor="middle">chip</text>
+    <text class="size" x="88" y="448" text-anchor="middle">72 × 72</text>
+    <text x="224" y="432" text-anchor="middle">folder</text>
+    <text class="size" x="224" y="448" text-anchor="middle">80 × 60</text>
+    <text x="360" y="432" text-anchor="middle">terminal</text>
+    <text class="size" x="360" y="448" text-anchor="middle">104 × 72</text>
+    <text x="496" y="432" text-anchor="middle">magnifier</text>
+    <text class="size" x="496" y="448" text-anchor="middle">64 × 64</text>
+    <text x="632" y="432" text-anchor="middle">cloud</text>
+    <text class="size" x="632" y="448" text-anchor="middle">96 × 60</text>
+    <text x="768" y="432" text-anchor="middle">shield</text>
+    <text class="size" x="768" y="448" text-anchor="middle">60 × 72</text>
+  </g>
+</svg>
